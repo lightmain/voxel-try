@@ -26,6 +26,14 @@
 | [src/v2/](src/v2/) | 传统人物建模与体素化的实验计划 |
 | build/ | 本地重建结果，Git 忽略此目录 |
 
+## V2-ultra 网格模型
+
+仅以[人物参考图](assets/reference/picture.webp)为造型依据，分头部、躯干与装备、双臂、下半身四部分重新建模。另用 V2 的实心采样方法生成了 152 格高的[体素场景](assets/v2/ultra/worker.blend)，配有[完整体素数据](assets/v2/ultra/worker.npz)和[体素四视图](docs/images/v2/ultra/worker.png)。
+
+[打开 Blender 场景](assets/v2/ultra/V2-ultra.blend) · [下载 GLB 模型](assets/v2/ultra/V2-ultra.glb) · [上半身特写](docs/images/v2/ultra/portrait.png) · [编辑和重建说明](src/v2/ultra/README.md)
+
+![V2-ultra 网格模型四视图](docs/images/v2/ultra/views.png)
+
 ## V1 的数据与几何
 
 [初版](assets/v1/worker.blend)高 150 格。[材质版](assets/v1/worker_v2.blend)调整了头盔和装备，高 152 格，包含 88,166 个体素、17 个部件。体素中心位于整数坐标，边长为 1，Z 轴向上。每个坐标只属于一个部件。
