@@ -1,0 +1,18 @@
+# Geometry inference only. Install after CUDA PyTorch + torchvision.
+diffusers==0.34.0
+transformers==4.53.3
+huggingface-hub>=0.34,<1
+accelerate>=1.4,<2
+einops
+omegaconf
+opencv-python-headless
+scikit-image
+scikit-learn
+trimesh
+pymeshlab
+pygltflib
+pyrender
+imageio-ffmpeg
+peft==0.16.0
+safetensors
+pyyaml

@@ -96,7 +96,7 @@ def thin_details(cells, objects, graph):
                 cells[p] = cells[p][0],o.active_material.name
 
 
-def sample():
+def sample(*, frame_path=None):
     graph = bpy.context.evaluated_depsgraph_get()
     cells = {}
     # Outer accessories win over their supports. Within a layer, small fittings win.
@@ -120,11 +120,13 @@ def sample():
     xyz = np.array(list(cells),dtype='i')
     labels = np.array(list(cells.values()),dtype='i')
     print('Grid', len(cells),xyz.min(0),xyz.max(0),len(parts),len(mats))
-    assert xyz[:,2].min()==0 and xyz[:,2].max()==151
+    assert xyz[:,2].min()==0
+    if frame_path is None:
+        assert xyz[:,2].max()==151
     assert len(v2.components(cells))==1
     for i in range(len(parts)):
         assert len(v2.components(p for p,v in cells.items() if v[0]==i))==1
-    np.savez_compressed(out/'worker.npz',xyz=xyz,part=labels[:,0],material=labels[:,1],
+    np.savez_compressed(frame_path or out/'worker.npz',xyz=xyz,part=labels[:,0],material=labels[:,1],
                         parts=parts,materials=mats,
                         palette=[bpy.data.materials[m].diffuse_color[:] for m in mats])
     return cells,parts,mats

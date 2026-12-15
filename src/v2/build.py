@@ -100,14 +100,18 @@ def inside(obj, graph):
     high = np.ceil(coords.max(axis=0)).astype(int)
     for x,y in product(range(low[0],high[0]+1),range(low[1],high[1]+1)):
         # Small fixed bias avoids casting exactly along a vertical face.
-        z = low[2]-1
-        hits = []
-        while True:
-            hit = tree.ray_cast((x+.00017,y+.00031,z),(0,0,1))[0]
-            if hit is None:
+        # Retry near tangencies of thin, animated shells with sub-grid offsets.
+        for dx,dy in ((.00017,.00031),(-.00037,.00011),(.00061,-.00043)):
+            z = low[2]-1
+            hits = []
+            while True:
+                hit = tree.ray_cast((x+dx,y+dy,z),(0,0,1))[0]
+                if hit is None:
+                    break
+                hits.append(int(np.ceil(hit.z-.0001)))
+                z = hit.z+.00005
+            if len(hits)%2 == 0:
                 break
-            hits.append(int(np.ceil(hit.z-.0001)))
-            z = hit.z+.00005
         assert len(hits)%2 == 0, (obj.name,x,y,hits)
         for a,b in zip(hits[::2],hits[1::2]):
             for k in range(a,b):
