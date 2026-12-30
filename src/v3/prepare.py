@@ -7,7 +7,7 @@ from scipy import ndimage as nd
 root=Path(__file__).resolve().parents[2]
 out=root/'build/v3/views'
 out.mkdir(parents=True,exist_ok=True)
-sheet=np.asarray(Image.open(root/'assets/reference/picture.webp').convert('RGB'))
+sheet=np.asarray(Image.open(root/'assets/reference/person.webp').convert('RGB'))
 for name,x1,x2 in [('front',0,382),('left',382,705),('back',705,1058),('high',1058,1536)]:
     rgb=sheet[:,x1:x2]
     # Low contrast grey floor shadows lie outside the garment and shoe edges.

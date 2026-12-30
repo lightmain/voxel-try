@@ -1,0 +1,1019 @@
+{
+  "gpu": "AMD Radeon 780M Graphics",
+  "gl_version": "4.3.0 Core Profile Context 24.10.26.240627",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "datasets": {
+    "v1_worker_152": {
+      "shape": [
+        56,
+        42,
+        152
+      ],
+      "voxels": 88166,
+      "geometry": {
+        "naive_mesh": {
+          "triangles": 1057992,
+          "vram_mb": 52.467,
+          "build_ms": 116.2
+        },
+        "culled_mesh": {
+          "triangles": 65656,
+          "vram_mb": 3.256,
+          "build_ms": 9.9
+        },
+        "greedy_mesh": {
+          "triangles": 19654,
+          "vram_mb": 0.975,
+          "build_ms": 248.6
+        },
+        "slices_6dir": {
+          "triangles": 840,
+          "vram_mb": 1.862,
+          "build_ms": 10.8,
+          "fill_efficiency": 0.0173
+        },
+        "sparse_quads": {
+          "triangles": 5774,
+          "vram_mb": 2.144,
+          "build_ms": 59.2,
+          "fill_efficiency": 0.2537
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 0.341,
+          "build_ms": 0.3
+        }
+      },
+      "scenarios": {
+        "1x_normal": {
+          "naive_mesh": {
+            "median_ms": 1.7223,
+            "p95_ms": 2.2791,
+            "fps": 580.6
+          },
+          "culled_mesh": {
+            "median_ms": 0.3321,
+            "p95_ms": 0.3505,
+            "fps": 3011.0,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.1759,
+            "p95_ms": 0.2414,
+            "fps": 5685.7,
+            "diff_pct": 0.002
+          },
+          "slices_6dir": {
+            "median_ms": 0.7937,
+            "p95_ms": 0.8125,
+            "fps": 1259.9,
+            "diff_pct": 0.002
+          },
+          "sparse_quads": {
+            "median_ms": 0.1962,
+            "p95_ms": 0.2816,
+            "fps": 5097.4,
+            "diff_pct": 0.002
+          },
+          "dda_raymarch": {
+            "median_ms": 0.686,
+            "p95_ms": 0.7476,
+            "fps": 1457.7,
+            "diff_pct": 0.002
+          }
+        },
+        "1x_closeup": {
+          "naive_mesh": {
+            "median_ms": 2.202,
+            "p95_ms": 2.6359,
+            "fps": 454.1
+          },
+          "culled_mesh": {
+            "median_ms": 0.32,
+            "p95_ms": 0.3791,
+            "fps": 3124.8
+          },
+          "greedy_mesh": {
+            "median_ms": 0.2164,
+            "p95_ms": 0.2668,
+            "fps": 4621.1
+          },
+          "slices_6dir": {
+            "median_ms": 0.7993,
+            "p95_ms": 0.8354,
+            "fps": 1251.2
+          },
+          "sparse_quads": {
+            "median_ms": 0.3045,
+            "p95_ms": 0.3225,
+            "fps": 3283.6
+          },
+          "dda_raymarch": {
+            "median_ms": 0.6125,
+            "p95_ms": 0.6445,
+            "fps": 1632.6
+          }
+        },
+        "64x_crowd": {
+          "naive_mesh": {
+            "median_ms": 52.2279,
+            "p95_ms": 53.6987,
+            "fps": 19.1
+          },
+          "culled_mesh": {
+            "median_ms": 2.9552,
+            "p95_ms": 3.1037,
+            "fps": 338.4
+          },
+          "greedy_mesh": {
+            "median_ms": 0.5075,
+            "p95_ms": 0.5317,
+            "fps": 1970.5
+          },
+          "slices_6dir": {
+            "median_ms": 0.8476,
+            "p95_ms": 0.8663,
+            "fps": 1179.7
+          },
+          "sparse_quads": {
+            "median_ms": 0.3265,
+            "p95_ms": 0.3828,
+            "fps": 3063.2
+          },
+          "dda_raymarch": {
+            "median_ms": 0.8805,
+            "p95_ms": 0.8934,
+            "fps": 1135.7
+          }
+        },
+        "256x_crowd": {
+          "naive_mesh": {
+            "median_ms": 206.4966,
+            "p95_ms": 208.7387,
+            "fps": 4.8
+          },
+          "culled_mesh": {
+            "median_ms": 10.5145,
+            "p95_ms": 11.1434,
+            "fps": 95.1
+          },
+          "greedy_mesh": {
+            "median_ms": 1.2418,
+            "p95_ms": 1.2705,
+            "fps": 805.3
+          },
+          "slices_6dir": {
+            "median_ms": 1.2513,
+            "p95_ms": 1.2616,
+            "fps": 799.2
+          },
+          "sparse_quads": {
+            "median_ms": 0.6414,
+            "p95_ms": 0.6585,
+            "fps": 1559.1
+          },
+          "dda_raymarch": {
+            "median_ms": 1.2708,
+            "p95_ms": 1.2942,
+            "fps": 786.9
+          }
+        }
+      }
+    },
+    "v54_motorbike_64": {
+      "shape": [
+        113,
+        269,
+        220
+      ],
+      "voxels": 1077109,
+      "geometry": {
+        "culled_mesh": {
+          "triangles": 912612,
+          "vram_mb": 45.257,
+          "build_ms": 168.2
+        },
+        "greedy_mesh": {
+          "triangles": 323690,
+          "vram_mb": 16.052,
+          "build_ms": 3923.0
+        },
+        "slices_6dir": {
+          "triangles": 2366,
+          "vram_mb": 37.654,
+          "build_ms": 229.4,
+          "fill_efficiency": 0.0116
+        },
+        "sparse_quads": {
+          "triangles": 63326,
+          "vram_mb": 41.142,
+          "build_ms": 1007.7,
+          "fill_efficiency": 0.2203
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 6.378,
+          "build_ms": 14.8
+        }
+      },
+      "scenarios": {
+        "1x_normal": {
+          "culled_mesh": {
+            "median_ms": 1.3579,
+            "p95_ms": 1.661,
+            "fps": 736.4,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.6363,
+            "p95_ms": 0.7268,
+            "fps": 1571.5,
+            "diff_pct": 0.002
+          },
+          "slices_6dir": {
+            "median_ms": 2.5582,
+            "p95_ms": 3.0147,
+            "fps": 390.9,
+            "diff_pct": 0.005
+          },
+          "sparse_quads": {
+            "median_ms": 0.4062,
+            "p95_ms": 0.4663,
+            "fps": 2461.7,
+            "diff_pct": 0.005
+          },
+          "dda_raymarch": {
+            "median_ms": 1.2303,
+            "p95_ms": 1.4108,
+            "fps": 812.8,
+            "diff_pct": 0.004
+          }
+        },
+        "1x_closeup": {
+          "culled_mesh": {
+            "median_ms": 1.9537,
+            "p95_ms": 2.2694,
+            "fps": 511.8
+          },
+          "greedy_mesh": {
+            "median_ms": 0.8797,
+            "p95_ms": 0.9494,
+            "fps": 1136.7
+          },
+          "slices_6dir": {
+            "median_ms": 6.2523,
+            "p95_ms": 6.4544,
+            "fps": 159.9
+          },
+          "sparse_quads": {
+            "median_ms": 0.9692,
+            "p95_ms": 1.006,
+            "fps": 1031.8
+          },
+          "dda_raymarch": {
+            "median_ms": 3.4552,
+            "p95_ms": 3.4733,
+            "fps": 289.4
+          }
+        },
+        "16x_fleet": {
+          "culled_mesh": {
+            "median_ms": 11.8204,
+            "p95_ms": 11.9575,
+            "fps": 84.6
+          },
+          "greedy_mesh": {
+            "median_ms": 4.0183,
+            "p95_ms": 4.1277,
+            "fps": 248.9
+          },
+          "slices_6dir": {
+            "median_ms": 9.4066,
+            "p95_ms": 9.7009,
+            "fps": 106.3
+          },
+          "sparse_quads": {
+            "median_ms": 1.3929,
+            "p95_ms": 1.4221,
+            "fps": 717.9
+          },
+          "dda_raymarch": {
+            "median_ms": 3.8912,
+            "p95_ms": 3.9272,
+            "fps": 257.0
+          }
+        }
+      }
+    },
+    "terrain_32": {
+      "shape": [
+        32,
+        32,
+        32
+      ],
+      "voxels": 16659,
+      "geometry": {
+        "naive_mesh": {
+          "triangles": 199908,
+          "vram_mb": 9.914,
+          "build_ms": 9.3
+        },
+        "culled_mesh": {
+          "triangles": 14344,
+          "vram_mb": 0.711,
+          "build_ms": 1.8
+        },
+        "greedy_mesh": {
+          "triangles": 4646,
+          "vram_mb": 0.23,
+          "build_ms": 31.0
+        },
+        "slices_6dir": {
+          "triangles": 222,
+          "vram_mb": 0.121,
+          "build_ms": 1.1,
+          "fill_efficiency": 0.0631
+        },
+        "sparse_quads": {
+          "triangles": 736,
+          "vram_mb": 0.151,
+          "build_ms": 5.1,
+          "fill_efficiency": 0.2488
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 0.031,
+          "build_ms": 0.0
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "naive_mesh": {
+            "median_ms": 0.8127,
+            "p95_ms": 1.0018,
+            "fps": 1230.5
+          },
+          "culled_mesh": {
+            "median_ms": 0.1857,
+            "p95_ms": 0.253,
+            "fps": 5385.6,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.1578,
+            "p95_ms": 0.2112,
+            "fps": 6337.9,
+            "diff_pct": 0.001
+          },
+          "slices_6dir": {
+            "median_ms": 0.5123,
+            "p95_ms": 0.5753,
+            "fps": 1952.1,
+            "diff_pct": 0.001
+          },
+          "sparse_quads": {
+            "median_ms": 0.2232,
+            "p95_ms": 0.3087,
+            "fps": 4479.5,
+            "diff_pct": 0.001
+          },
+          "dda_raymarch": {
+            "median_ms": 0.6737,
+            "p95_ms": 0.736,
+            "fps": 1484.4,
+            "diff_pct": 0.001
+          }
+        },
+        "16x_grid": {
+          "naive_mesh": {
+            "median_ms": 3.2963,
+            "p95_ms": 4.1039,
+            "fps": 303.4
+          },
+          "culled_mesh": {
+            "median_ms": 0.367,
+            "p95_ms": 0.4196,
+            "fps": 2724.5
+          },
+          "greedy_mesh": {
+            "median_ms": 0.3011,
+            "p95_ms": 0.3466,
+            "fps": 3320.9
+          },
+          "slices_6dir": {
+            "median_ms": 0.8898,
+            "p95_ms": 0.9436,
+            "fps": 1123.8
+          },
+          "sparse_quads": {
+            "median_ms": 0.5393,
+            "p95_ms": 0.5721,
+            "fps": 1854.4
+          },
+          "dda_raymarch": {
+            "median_ms": 0.6605,
+            "p95_ms": 0.6746,
+            "fps": 1514.0
+          }
+        }
+      }
+    },
+    "terrain_64": {
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "voxels": 134815,
+      "geometry": {
+        "naive_mesh": {
+          "triangles": 1617780,
+          "vram_mb": 80.227,
+          "build_ms": 131.8
+        },
+        "culled_mesh": {
+          "triangles": 57920,
+          "vram_mb": 2.872,
+          "build_ms": 10.8
+        },
+        "greedy_mesh": {
+          "triangles": 17802,
+          "vram_mb": 0.883,
+          "build_ms": 184.2
+        },
+        "slices_6dir": {
+          "triangles": 438,
+          "vram_mb": 0.881,
+          "build_ms": 7.7,
+          "fill_efficiency": 0.0323
+        },
+        "sparse_quads": {
+          "triangles": 3168,
+          "vram_mb": 1.037,
+          "build_ms": 29.9,
+          "fill_efficiency": 0.2161
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 0.25,
+          "build_ms": 1.0
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "naive_mesh": {
+            "median_ms": 2.7139,
+            "p95_ms": 3.1875,
+            "fps": 368.5
+          },
+          "culled_mesh": {
+            "median_ms": 0.2709,
+            "p95_ms": 0.3276,
+            "fps": 3691.7,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.1926,
+            "p95_ms": 0.239,
+            "fps": 5192.6,
+            "diff_pct": 0.001
+          },
+          "slices_6dir": {
+            "median_ms": 0.6024,
+            "p95_ms": 0.6384,
+            "fps": 1660.1,
+            "diff_pct": 0.002
+          },
+          "sparse_quads": {
+            "median_ms": 0.2765,
+            "p95_ms": 0.3585,
+            "fps": 3616.9,
+            "diff_pct": 0.002
+          },
+          "dda_raymarch": {
+            "median_ms": 1.1009,
+            "p95_ms": 1.2673,
+            "fps": 908.4,
+            "diff_pct": 0.002
+          }
+        },
+        "16x_grid": {
+          "naive_mesh": {
+            "median_ms": 22.1047,
+            "p95_ms": 22.7925,
+            "fps": 45.2
+          },
+          "culled_mesh": {
+            "median_ms": 1.1614,
+            "p95_ms": 1.2425,
+            "fps": 861.1
+          },
+          "greedy_mesh": {
+            "median_ms": 0.4439,
+            "p95_ms": 0.533,
+            "fps": 2253.0
+          },
+          "slices_6dir": {
+            "median_ms": 1.6703,
+            "p95_ms": 1.7627,
+            "fps": 598.7
+          },
+          "sparse_quads": {
+            "median_ms": 0.6463,
+            "p95_ms": 0.6962,
+            "fps": 1547.3
+          },
+          "dda_raymarch": {
+            "median_ms": 1.1762,
+            "p95_ms": 1.1896,
+            "fps": 850.2
+          }
+        }
+      }
+    },
+    "terrain_128": {
+      "shape": [
+        128,
+        128,
+        128
+      ],
+      "voxels": 1084986,
+      "geometry": {
+        "naive_mesh": {
+          "triangles": 13019832,
+          "vram_mb": 645.667,
+          "build_ms": 1175.8
+        },
+        "culled_mesh": {
+          "triangles": 232244,
+          "vram_mb": 11.517,
+          "build_ms": 58.8
+        },
+        "greedy_mesh": {
+          "triangles": 68830,
+          "vram_mb": 3.413,
+          "build_ms": 1032.2
+        },
+        "slices_6dir": {
+          "triangles": 884,
+          "vram_mb": 6.957,
+          "build_ms": 92.2,
+          "fill_efficiency": 0.016
+        },
+        "sparse_quads": {
+          "triangles": 13910,
+          "vram_mb": 7.702,
+          "build_ms": 238.1,
+          "fill_efficiency": 0.2269
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 2.0,
+          "build_ms": 15.7
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "naive_mesh": {
+            "median_ms": 13.1884,
+            "p95_ms": 13.4737,
+            "fps": 75.8
+          },
+          "culled_mesh": {
+            "median_ms": 0.5189,
+            "p95_ms": 0.5538,
+            "fps": 1927.2,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.3562,
+            "p95_ms": 0.3786,
+            "fps": 2807.4,
+            "diff_pct": 0.002
+          },
+          "slices_6dir": {
+            "median_ms": 1.477,
+            "p95_ms": 1.5781,
+            "fps": 677.0,
+            "diff_pct": 0.004
+          },
+          "sparse_quads": {
+            "median_ms": 0.3944,
+            "p95_ms": 0.4518,
+            "fps": 2535.2,
+            "diff_pct": 0.004
+          },
+          "dda_raymarch": {
+            "median_ms": 1.5476,
+            "p95_ms": 2.2975,
+            "fps": 646.2,
+            "diff_pct": 0.004
+          }
+        },
+        "16x_grid": {
+          "naive_mesh": {
+            "median_ms": 163.6504,
+            "p95_ms": 164.9384,
+            "fps": 6.1
+          },
+          "culled_mesh": {
+            "median_ms": 3.2096,
+            "p95_ms": 3.3676,
+            "fps": 311.6
+          },
+          "greedy_mesh": {
+            "median_ms": 1.3924,
+            "p95_ms": 1.6608,
+            "fps": 718.2
+          },
+          "slices_6dir": {
+            "median_ms": 3.7441,
+            "p95_ms": 3.8922,
+            "fps": 267.1
+          },
+          "sparse_quads": {
+            "median_ms": 0.7918,
+            "p95_ms": 0.8242,
+            "fps": 1263.0
+          },
+          "dda_raymarch": {
+            "median_ms": 2.2697,
+            "p95_ms": 2.2906,
+            "fps": 440.6
+          }
+        }
+      }
+    },
+    "terrain_256": {
+      "shape": [
+        256,
+        256,
+        256
+      ],
+      "voxels": 8705791,
+      "geometry": {
+        "culled_mesh": {
+          "triangles": 930232,
+          "vram_mb": 46.131,
+          "build_ms": 340.9
+        },
+        "greedy_mesh": {
+          "triangles": 270392,
+          "vram_mb": 13.409,
+          "build_ms": 7404.4
+        },
+        "slices_6dir": {
+          "triangles": 1766,
+          "vram_mb": 55.289,
+          "build_ms": 2515.6,
+          "fill_efficiency": 0.008
+        },
+        "sparse_quads": {
+          "triangles": 58458,
+          "vram_mb": 58.532,
+          "build_ms": 3672.1,
+          "fill_efficiency": 0.2345
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 16.0,
+          "build_ms": 1146.2
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "culled_mesh": {
+            "median_ms": 1.1662,
+            "p95_ms": 1.314,
+            "fps": 857.5,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 0.5313,
+            "p95_ms": 0.5945,
+            "fps": 1882.1,
+            "diff_pct": 0.004
+          },
+          "slices_6dir": {
+            "median_ms": 3.2678,
+            "p95_ms": 3.6309,
+            "fps": 306.0,
+            "diff_pct": 0.007
+          },
+          "sparse_quads": {
+            "median_ms": 0.5422,
+            "p95_ms": 0.5698,
+            "fps": 1844.3,
+            "diff_pct": 0.007
+          },
+          "dda_raymarch": {
+            "median_ms": 1.5738,
+            "p95_ms": 1.8131,
+            "fps": 635.4,
+            "diff_pct": 0.008
+          }
+        },
+        "16x_grid": {
+          "culled_mesh": {
+            "median_ms": 10.3287,
+            "p95_ms": 13.7039,
+            "fps": 96.8
+          },
+          "greedy_mesh": {
+            "median_ms": 3.4365,
+            "p95_ms": 3.4905,
+            "fps": 291.0
+          },
+          "slices_6dir": {
+            "median_ms": 12.6025,
+            "p95_ms": 12.9241,
+            "fps": 79.3
+          },
+          "sparse_quads": {
+            "median_ms": 2.0247,
+            "p95_ms": 2.0771,
+            "fps": 493.9
+          },
+          "dda_raymarch": {
+            "median_ms": 6.2273,
+            "p95_ms": 6.4614,
+            "fps": 160.6
+          }
+        }
+      }
+    },
+    "fragmented_64": {
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "voxels": 173990,
+      "geometry": {
+        "naive_mesh": {
+          "triangles": 2087880,
+          "vram_mb": 103.54,
+          "build_ms": 122.6
+        },
+        "culled_mesh": {
+          "triangles": 461148,
+          "vram_mb": 22.869,
+          "build_ms": 40.4
+        },
+        "greedy_mesh": {
+          "triangles": 408006,
+          "vram_mb": 20.233,
+          "build_ms": 1542.0
+        },
+        "slices_6dir": {
+          "triangles": 768,
+          "vram_mb": 1.544,
+          "build_ms": 10.7,
+          "fill_efficiency": 0.1466
+        },
+        "sparse_quads": {
+          "triangles": 9984,
+          "vram_mb": 2.071,
+          "build_ms": 66.3,
+          "fill_efficiency": 0.2373
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 0.25,
+          "build_ms": 0.9
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "naive_mesh": {
+            "median_ms": 3.7701,
+            "p95_ms": 4.031,
+            "fps": 265.2
+          },
+          "culled_mesh": {
+            "median_ms": 1.6015,
+            "p95_ms": 1.6946,
+            "fps": 624.4,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 1.2276,
+            "p95_ms": 1.2655,
+            "fps": 814.6,
+            "diff_pct": 0.001
+          },
+          "slices_6dir": {
+            "median_ms": 1.6156,
+            "p95_ms": 1.6666,
+            "fps": 619.0,
+            "diff_pct": 0.009
+          },
+          "sparse_quads": {
+            "median_ms": 1.3018,
+            "p95_ms": 1.3437,
+            "fps": 768.2,
+            "diff_pct": 0.01
+          },
+          "dda_raymarch": {
+            "median_ms": 0.1441,
+            "p95_ms": 0.1993,
+            "fps": 6940.6,
+            "diff_pct": 0.008
+          }
+        },
+        "1x_distant_subpixel": {
+          "naive_mesh": {
+            "median_ms": 1.7948,
+            "p95_ms": 2.4884,
+            "fps": 557.2
+          },
+          "culled_mesh": {
+            "median_ms": 0.4422,
+            "p95_ms": 0.4865,
+            "fps": 2261.5
+          },
+          "greedy_mesh": {
+            "median_ms": 0.4032,
+            "p95_ms": 0.454,
+            "fps": 2480.4
+          },
+          "slices_6dir": {
+            "median_ms": 0.1057,
+            "p95_ms": 0.1582,
+            "fps": 9464.3
+          },
+          "sparse_quads": {
+            "median_ms": 0.1245,
+            "p95_ms": 0.1783,
+            "fps": 8033.4
+          },
+          "dda_raymarch": {
+            "median_ms": 0.0778,
+            "p95_ms": 0.1273,
+            "fps": 12853.5
+          }
+        },
+        "64x_forest": {
+          "naive_mesh": {
+            "median_ms": 87.0443,
+            "p95_ms": 89.7424,
+            "fps": 11.5
+          },
+          "culled_mesh": {
+            "median_ms": 20.0476,
+            "p95_ms": 21.2222,
+            "fps": 49.9
+          },
+          "greedy_mesh": {
+            "median_ms": 17.924,
+            "p95_ms": 18.1925,
+            "fps": 55.8
+          },
+          "slices_6dir": {
+            "median_ms": 1.3034,
+            "p95_ms": 1.3164,
+            "fps": 767.2
+          },
+          "sparse_quads": {
+            "median_ms": 1.4593,
+            "p95_ms": 1.4937,
+            "fps": 685.3
+          },
+          "dda_raymarch": {
+            "median_ms": 0.324,
+            "p95_ms": 0.3795,
+            "fps": 3086.0
+          }
+        }
+      }
+    },
+    "fragmented_128": {
+      "shape": [
+        128,
+        128,
+        128
+      ],
+      "voxels": 1393218,
+      "geometry": {
+        "culled_mesh": {
+          "triangles": 3614120,
+          "vram_mb": 179.228,
+          "build_ms": 391.4
+        },
+        "greedy_mesh": {
+          "triangles": 3204832,
+          "vram_mb": 158.931,
+          "build_ms": 11492.5
+        },
+        "slices_6dir": {
+          "triangles": 1536,
+          "vram_mb": 12.088,
+          "build_ms": 82.1,
+          "fill_efficiency": 0.1436
+        },
+        "sparse_quads": {
+          "triangles": 56832,
+          "vram_mb": 15.252,
+          "build_ms": 479.8,
+          "fill_efficiency": 0.2491
+        },
+        "dda_raymarch": {
+          "triangles": 12,
+          "vram_mb": 2.0,
+          "build_ms": 16.5
+        }
+      },
+      "scenarios": {
+        "1x_fullframe": {
+          "culled_mesh": {
+            "median_ms": 5.8843,
+            "p95_ms": 6.5203,
+            "fps": 169.9,
+            "diff_pct": 0.0
+          },
+          "greedy_mesh": {
+            "median_ms": 5.2444,
+            "p95_ms": 5.4858,
+            "fps": 190.7,
+            "diff_pct": 0.001
+          },
+          "slices_6dir": {
+            "median_ms": 3.6804,
+            "p95_ms": 3.9206,
+            "fps": 271.7,
+            "diff_pct": 0.018
+          },
+          "sparse_quads": {
+            "median_ms": 2.846,
+            "p95_ms": 2.9916,
+            "fps": 351.4,
+            "diff_pct": 0.018
+          },
+          "dda_raymarch": {
+            "median_ms": 0.1723,
+            "p95_ms": 0.225,
+            "fps": 5805.2,
+            "diff_pct": 0.017
+          }
+        },
+        "1x_distant_subpixel": {
+          "culled_mesh": {
+            "median_ms": 2.7802,
+            "p95_ms": 3.1034,
+            "fps": 359.7
+          },
+          "greedy_mesh": {
+            "median_ms": 2.6322,
+            "p95_ms": 2.8926,
+            "fps": 379.9
+          },
+          "slices_6dir": {
+            "median_ms": 0.2334,
+            "p95_ms": 0.3062,
+            "fps": 4283.8
+          },
+          "sparse_quads": {
+            "median_ms": 0.2594,
+            "p95_ms": 0.3243,
+            "fps": 3855.1
+          },
+          "dda_raymarch": {
+            "median_ms": 0.0768,
+            "p95_ms": 0.1233,
+            "fps": 13024.2
+          }
+        },
+        "64x_forest": {
+          "culled_mesh": {
+            "median_ms": 148.7122,
+            "p95_ms": 159.2098,
+            "fps": 6.7
+          },
+          "greedy_mesh": {
+            "median_ms": 148.7069,
+            "p95_ms": 152.8891,
+            "fps": 6.7
+          },
+          "slices_6dir": {
+            "median_ms": 2.3734,
+            "p95_ms": 2.4474,
+            "fps": 421.3
+          },
+          "sparse_quads": {
+            "median_ms": 3.3635,
+            "p95_ms": 3.4077,
+            "fps": 297.3
+          },
+          "dda_raymarch": {
+            "median_ms": 0.3871,
+            "p95_ms": 0.4251,
+            "fps": 2583.3
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "voxel_size": 0.015,
+  "origin": [
+    -31,
+    -22,
+    0
+  ],
+  "shape": [
+    63,
+    45,
+    122
+  ],
+  "parts": {
+    "1": "01_Helmet_And_Head",
+    "2": "02_Torso_And_Harness",
+    "3": "03_Backpack",
+    "4": "04_Arm_Right",
+    "5": "05_Arm_Left",
+    "6": "06_Belt_And_Pouches",
+    "7": "07_Legs_And_Gear",
+    "8": "08_Boots"
+  },
+  "palette": {
+    "1": {
+      "name": "white_hi",
+      "rgb": [
+        248,
+        243,
+        232
+      ],
+      "metallic": 0.04,
+      "roughness": 0.4,
+      "emission": 0.0,
+      "coat": 0.08
+    },
+    "2": {
+      "name": "white_mid",
+      "rgb": [
+        228,
+        220,
+        204
+      ],
+      "metallic": 0.04,
+      "roughness": 0.45,
+      "emission": 0.0,
+      "coat": 0.05
+    },
+    "3": {
+      "name": "white_shd",
+      "rgb": [
+        188,
+        179,
+        162
+      ],
+      "metallic": 0.04,
+      "roughness": 0.52,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "4": {
+      "name": "yellow_hi",
+      "rgb": [
+        244,
+        190,
+        48
+      ],
+      "metallic": 0.04,
+      "roughness": 0.42,
+      "emission": 0.0,
+      "coat": 0.06
+    },
+    "5": {
+      "name": "yellow_mid",
+      "rgb": [
+        220,
+        156,
+        28
+      ],
+      "metallic": 0.04,
+      "roughness": 0.48,
+      "emission": 0.0,
+      "coat": 0.02
+    },
+    "6": {
+      "name": "yellow_shd",
+      "rgb": [
+        176,
+        114,
+        18
+      ],
+      "metallic": 0.04,
+      "roughness": 0.56,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "7": {
+      "name": "yellow_deep",
+      "rgb": [
+        128,
+        76,
+        12
+      ],
+      "metallic": 0.04,
+      "roughness": 0.64,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "8": {
+      "name": "suit_hi",
+      "rgb": [
+        118,
+        112,
+        102
+      ],
+      "metallic": 0.02,
+      "roughness": 0.78,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "9": {
+      "name": "suit_mid",
+      "rgb": [
+        90,
+        85,
+        77
+      ],
+      "metallic": 0.02,
+      "roughness": 0.82,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "10": {
+      "name": "suit_dark",
+      "rgb": [
+        66,
+        62,
+        56
+      ],
+      "metallic": 0.02,
+      "roughness": 0.85,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "11": {
+      "name": "suit_deep",
+      "rgb": [
+        44,
+        41,
+        38
+      ],
+      "metallic": 0.02,
+      "roughness": 0.88,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "12": {
+      "name": "suit_black",
+      "rgb": [
+        28,
+        26,
+        24
+      ],
+      "metallic": 0.05,
+      "roughness": 0.72,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "13": {
+      "name": "metal_hi",
+      "rgb": [
+        196,
+        198,
+        198
+      ],
+      "metallic": 0.68,
+      "roughness": 0.28,
+      "emission": 0.0,
+      "coat": 0.12
+    },
+    "14": {
+      "name": "metal_mid",
+      "rgb": [
+        138,
+        142,
+        145
+      ],
+      "metallic": 0.52,
+      "roughness": 0.36,
+      "emission": 0.0,
+      "coat": 0.05
+    },
+    "15": {
+      "name": "metal_dark",
+      "rgb": [
+        90,
+        94,
+        98
+      ],
+      "metallic": 0.44,
+      "roughness": 0.42,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "16": {
+      "name": "metal_deep",
+      "rgb": [
+        52,
+        54,
+        57
+      ],
+      "metallic": 0.38,
+      "roughness": 0.48,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "17": {
+      "name": "brown_hi",
+      "rgb": [
+        162,
+        122,
+        82
+      ],
+      "metallic": 0.02,
+      "roughness": 0.64,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "18": {
+      "name": "brown_mid",
+      "rgb": [
+        126,
+        90,
+        58
+      ],
+      "metallic": 0.02,
+      "roughness": 0.68,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "19": {
+      "name": "brown_dark",
+      "rgb": [
+        88,
+        62,
+        40
+      ],
+      "metallic": 0.02,
+      "roughness": 0.75,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "20": {
+      "name": "brown_deep",
+      "rgb": [
+        56,
+        39,
+        25
+      ],
+      "metallic": 0.02,
+      "roughness": 0.82,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "21": {
+      "name": "tan_hi",
+      "rgb": [
+        220,
+        202,
+        170
+      ],
+      "metallic": 0.02,
+      "roughness": 0.6,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "22": {
+      "name": "tan_mid",
+      "rgb": [
+        188,
+        168,
+        134
+      ],
+      "metallic": 0.02,
+      "roughness": 0.66,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "23": {
+      "name": "tan_dark",
+      "rgb": [
+        142,
+        122,
+        92
+      ],
+      "metallic": 0.02,
+      "roughness": 0.72,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "24": {
+      "name": "orange_hi",
+      "rgb": [
+        224,
+        82,
+        34
+      ],
+      "metallic": 0.04,
+      "roughness": 0.42,
+      "emission": 0.0,
+      "coat": 0.08
+    },
+    "25": {
+      "name": "orange_dark",
+      "rgb": [
+        160,
+        50,
+        18
+      ],
+      "metallic": 0.04,
+      "roughness": 0.52,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "26": {
+      "name": "red_led",
+      "rgb": [
+        224,
+        38,
+        22
+      ],
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "emission": 0.75,
+      "coat": 0.4
+    },
+    "27": {
+      "name": "cheek_brown",
+      "rgb": [
+        142,
+        88,
+        68
+      ],
+      "metallic": 0.0,
+      "roughness": 0.7,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "28": {
+      "name": "visor_hi",
+      "rgb": [
+        255,
+        212,
+        82
+      ],
+      "metallic": 0.28,
+      "roughness": 0.08,
+      "emission": 0.18,
+      "coat": 0.92
+    },
+    "29": {
+      "name": "visor_mid",
+      "rgb": [
+        228,
+        162,
+        26
+      ],
+      "metallic": 0.34,
+      "roughness": 0.1,
+      "emission": 0.1,
+      "coat": 0.92
+    },
+    "30": {
+      "name": "visor_dark",
+      "rgb": [
+        164,
+        102,
+        16
+      ],
+      "metallic": 0.34,
+      "roughness": 0.12,
+      "emission": 0.0,
+      "coat": 0.88
+    },
+    "31": {
+      "name": "emit_white",
+      "rgb": [
+        255,
+        248,
+        218
+      ],
+      "metallic": 0.0,
+      "roughness": 0.14,
+      "emission": 4.2,
+      "coat": 0.2
+    },
+    "32": {
+      "name": "emit_yellow",
+      "rgb": [
+        255,
+        206,
+        56
+      ],
+      "metallic": 0.0,
+      "roughness": 0.14,
+      "emission": 3.2,
+      "coat": 0.2
+    },
+    "33": {
+      "name": "emit_amber",
+      "rgb": [
+        242,
+        158,
+        20
+      ],
+      "metallic": 0.0,
+      "roughness": 0.2,
+      "emission": 1.5,
+      "coat": 0.15
+    },
+    "34": {
+      "name": "sole_mid",
+      "rgb": [
+        88,
+        70,
+        50
+      ],
+      "metallic": 0.02,
+      "roughness": 0.86,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "35": {
+      "name": "sole_dark",
+      "rgb": [
+        52,
+        42,
+        30
+      ],
+      "metallic": 0.02,
+      "roughness": 0.9,
+      "emission": 0.0,
+      "coat": 0.0
+    },
+    "36": {
+      "name": "glove_mid",
+      "rgb": [
+        68,
+        67,
+        64
+      ],
+      "metallic": 0.04,
+      "roughness": 0.66,
+      "emission": 0.0,
+      "coat": 0.05
+    },
+    "37": {
+      "name": "glove_dark",
+      "rgb": [
+        38,
+        37,
+        35
+      ],
+      "metallic": 0.04,
+      "roughness": 0.72,
+      "emission": 0.0,
+      "coat": 0.05
+    },
+    "38": {
+      "name": "pouch_olive",
+      "rgb": [
+        108,
+        100,
+        88
+      ],
+      "metallic": 0.02,
+      "roughness": 0.74,
+      "emission": 0.0,
+      "coat": 0.0
+    }
+  }
+}

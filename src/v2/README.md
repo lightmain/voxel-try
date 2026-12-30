@@ -4,7 +4,7 @@
 
 当前脚本对袖子和裤腿的截面做三次插值，在肘、膝和靴口附近沿斜向改变曲面半径，形成褶皱。调整两腿间距，分开大腿绑带。面罩滤盒、肩带扣件、护膝、背包和鞋底增加独立网格。褶皱按位置预设，未做布料模拟。
 
-对照[参考图](../../assets/reference/picture.webp)，用 [model.py](model.py) 生成可编辑的封闭网格。[build.py](build.py) 重新打开源模型，读取应用修改器后的网格，转换为体素，再生成分部件表面。
+对照[参考图](../../assets/reference/person.webp)，用 [model.py](model.py) 生成可编辑的封闭网格。[build.py](build.py) 重新打开源模型，读取应用修改器后的网格，转换为体素，再生成分部件表面。
 
 | [源模型](../../assets/v2/refined/source.blend) | [体素场景](../../assets/v2/refined/worker.blend) |
 | --- | --- |

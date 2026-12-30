@@ -10,7 +10,7 @@
 
 ## 文件管理
 
-- 原图在 [assets/reference/picture.webp](assets/reference/picture.webp)。把 V1 作为对照，V2 的代码和成果使用各自的 v2 子目录。未经要求不要覆盖手工修改的场景。
+- 原图在 [assets/reference/person.webp](assets/reference/person.webp)。把 V1 作为对照，V2 的代码和成果使用各自的 v2 子目录。未经要求不要覆盖手工修改的场景。
 - 用脚本自身的路径定位项目。构建结果写入 build/，不要把 Blender 备份、缓存或临时渲染加入 Git。
 - 执行建模脚本会重置或重新打开场景。用独立的 Blender 后台进程运行，避免丢失交互窗口中未保存的工作。
 

@@ -1,4 +1,5 @@
 /build/
+*.blend
 *.blend[0-9]*
 *.blend@
 __pycache__/
@@ -6,3 +7,19 @@ __pycache__/
 .venv/
 .DS_Store
 Thumbs.db
+
+# 未纳入报告的渲染图与视频产物
+src/**/renders/
+docs/images/v5/motorbike-ultra/
+docs/images/v5/withface/*
+!docs/images/v5/withface/bust/
+docs/images/v5/withface/bust/*
+!docs/images/v5/withface/bust/compare-three.png
+!docs/images/v5/withface/cel/
+docs/images/v5/withface/cel/*
+!docs/images/v5/withface/cel/front.png
+!docs/images/v5/withface/toon/
+docs/images/v5/withface/toon/*
+!docs/images/v5/withface/toon/acting.gif
+!docs/images/v5/withface/toon/front.png
+!docs/images/v5/withface/toon/red-normals.png

@@ -1,0 +1,2523 @@
+{
+  "voxel_size": 0.01,
+  "bones": [
+    {
+      "name": "Root",
+      "parent": null,
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Pelvis",
+      "parent": "Root",
+      "head": [
+        0.0,
+        0.2,
+        82.0
+      ],
+      "tail": [
+        0.0,
+        0.2,
+        96.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Spine_Lower",
+      "parent": "Pelvis",
+      "head": [
+        0.0,
+        0.2,
+        96.0
+      ],
+      "tail": [
+        0.0,
+        0.2,
+        118.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Spine_Upper",
+      "parent": "Spine_Lower",
+      "head": [
+        0.0,
+        0.2,
+        118.0
+      ],
+      "tail": [
+        0.0,
+        0.3,
+        146.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Spine_Upper",
+      "head": [
+        0.0,
+        0.5,
+        146.0
+      ],
+      "tail": [
+        0.0,
+        0.5,
+        155.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "head": [
+        0.0,
+        0.5,
+        155.0
+      ],
+      "tail": [
+        0.0,
+        0.5,
+        180.0
+      ],
+      "pose_rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "UpperArm_R",
+      "parent": "Spine_Upper",
+      "head": [
+        -20.0,
+        0.5,
+        138.0
+      ],
+      "tail": [
+        -20.0,
+        0.5,
+        111.0
+      ],
+      "pose_rot_deg": [
+        4.0,
+        19.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ElbowPad_R",
+      "parent": "UpperArm_R",
+      "head": [
+        -20.0,
+        0.5,
+        111.0
+      ],
+      "tail": [
+        -20.0,
+        4.5,
+        111.0
+      ],
+      "pose_rot_deg": [
+        -10.0,
+        -2.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Forearm_R",
+      "parent": "UpperArm_R",
+      "head": [
+        -20.0,
+        0.5,
+        111.0
+      ],
+      "tail": [
+        -20.0,
+        0.5,
+        86.0
+      ],
+      "pose_rot_deg": [
+        -20.0,
+        -4.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hand_R",
+      "parent": "Forearm_R",
+      "head": [
+        -20.0,
+        0.5,
+        86.0
+      ],
+      "tail": [
+        -20.0,
+        0.5,
+        72.0
+      ],
+      "pose_rot_deg": [
+        8.0,
+        -12.0,
+        0.0
+      ]
+    },
+    {
+      "name": "UpperArm_L",
+      "parent": "Spine_Upper",
+      "head": [
+        20.0,
+        0.5,
+        138.0
+      ],
+      "tail": [
+        20.0,
+        0.5,
+        111.0
+      ],
+      "pose_rot_deg": [
+        4.0,
+        -19.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ElbowPad_L",
+      "parent": "UpperArm_L",
+      "head": [
+        20.0,
+        0.5,
+        111.0
+      ],
+      "tail": [
+        20.0,
+        4.5,
+        111.0
+      ],
+      "pose_rot_deg": [
+        -10.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Forearm_L",
+      "parent": "UpperArm_L",
+      "head": [
+        20.0,
+        0.5,
+        111.0
+      ],
+      "tail": [
+        20.0,
+        0.5,
+        86.0
+      ],
+      "pose_rot_deg": [
+        -20.0,
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hand_L",
+      "parent": "Forearm_L",
+      "head": [
+        20.0,
+        0.5,
+        86.0
+      ],
+      "tail": [
+        20.0,
+        0.5,
+        72.0
+      ],
+      "pose_rot_deg": [
+        8.0,
+        12.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Thigh_R",
+      "parent": "Pelvis",
+      "head": [
+        -11.0,
+        0.2,
+        80.0
+      ],
+      "tail": [
+        -11.0,
+        0.2,
+        49.0
+      ],
+      "pose_rot_deg": [
+        -3.5,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "name": "KneePad_R",
+      "parent": "Thigh_R",
+      "head": [
+        -11.0,
+        0.2,
+        49.0
+      ],
+      "tail": [
+        -11.0,
+        -4.0,
+        49.0
+      ],
+      "pose_rot_deg": [
+        6.0,
+        -2.2,
+        0.0
+      ]
+    },
+    {
+      "name": "Shin_R",
+      "parent": "Thigh_R",
+      "head": [
+        -11.0,
+        0.2,
+        49.0
+      ],
+      "tail": [
+        -11.0,
+        0.2,
+        22.0
+      ],
+      "pose_rot_deg": [
+        12.5,
+        -4.5,
+        0.0
+      ]
+    },
+    {
+      "name": "Boot_R",
+      "parent": "Shin_R",
+      "head": [
+        -11.0,
+        0.2,
+        22.0
+      ],
+      "tail": [
+        -11.0,
+        0.2,
+        0.0
+      ],
+      "pose_rot_deg": [
+        -9.0,
+        -3.5,
+        -5.0
+      ]
+    },
+    {
+      "name": "Thigh_L",
+      "parent": "Pelvis",
+      "head": [
+        11.0,
+        0.2,
+        80.0
+      ],
+      "tail": [
+        11.0,
+        0.2,
+        49.0
+      ],
+      "pose_rot_deg": [
+        -3.5,
+        -8.0,
+        0.0
+      ]
+    },
+    {
+      "name": "KneePad_L",
+      "parent": "Thigh_L",
+      "head": [
+        11.0,
+        0.2,
+        49.0
+      ],
+      "tail": [
+        11.0,
+        -4.0,
+        49.0
+      ],
+      "pose_rot_deg": [
+        6.0,
+        2.2,
+        0.0
+      ]
+    },
+    {
+      "name": "Shin_L",
+      "parent": "Thigh_L",
+      "head": [
+        11.0,
+        0.2,
+        49.0
+      ],
+      "tail": [
+        11.0,
+        0.2,
+        22.0
+      ],
+      "pose_rot_deg": [
+        12.5,
+        4.5,
+        0.0
+      ]
+    },
+    {
+      "name": "Boot_L",
+      "parent": "Shin_L",
+      "head": [
+        11.0,
+        0.2,
+        22.0
+      ],
+      "tail": [
+        11.0,
+        0.2,
+        0.0
+      ],
+      "pose_rot_deg": [
+        -9.0,
+        3.5,
+        5.0
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "prefix": "p000",
+      "name": "Neck_Collar",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper",
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 5389,
+      "n_wedges": 0,
+      "n_polys": 2382,
+      "n_tris": 4764
+    },
+    {
+      "prefix": "p001",
+      "name": "Head_Helmet",
+      "bone": "Head",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 19008,
+      "n_wedges": 86,
+      "n_polys": 5808,
+      "n_tris": 11588
+    },
+    {
+      "prefix": "p002",
+      "name": "Resp_Filter_R",
+      "bone": "Head",
+      "loc": [
+        -0.086,
+        -0.11,
+        -0.05
+      ],
+      "rot_deg": [
+        -6.0,
+        -4.0,
+        -34.0
+      ],
+      "weight_bones": [
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 346,
+      "n_wedges": 44,
+      "n_polys": 346,
+      "n_tris": 672
+    },
+    {
+      "prefix": "p003",
+      "name": "Resp_Filter_L",
+      "bone": "Head",
+      "loc": [
+        0.086,
+        -0.11,
+        -0.05
+      ],
+      "rot_deg": [
+        -6.0,
+        4.0,
+        34.0
+      ],
+      "weight_bones": [
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 346,
+      "n_wedges": 44,
+      "n_polys": 346,
+      "n_tris": 672
+    },
+    {
+      "prefix": "p004",
+      "name": "Helmet_Earcup_R",
+      "bone": "Head",
+      "loc": [
+        -0.115,
+        0.015,
+        0.045
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 115,
+      "n_wedges": 16,
+      "n_polys": 150,
+      "n_tris": 284
+    },
+    {
+      "prefix": "p005",
+      "name": "Helmet_Earcup_L",
+      "bone": "Head",
+      "loc": [
+        0.115,
+        0.015,
+        0.045
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Head"
+      ],
+      "crease_ink": true,
+      "n_cells": 115,
+      "n_wedges": 16,
+      "n_polys": 150,
+      "n_tris": 284
+    },
+    {
+      "prefix": "p006",
+      "name": "Torso_Core",
+      "bone": "Pelvis",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Spine_Lower",
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 38494,
+      "n_wedges": 0,
+      "n_polys": 9094,
+      "n_tris": 18188
+    },
+    {
+      "prefix": "p007",
+      "name": "Chest_Rig",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 2447,
+      "n_wedges": 0,
+      "n_polys": 1940,
+      "n_tris": 3880
+    },
+    {
+      "prefix": "p008",
+      "name": "Side_Strap_R",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 138,
+      "n_wedges": 0,
+      "n_polys": 242,
+      "n_tris": 484
+    },
+    {
+      "prefix": "p009",
+      "name": "Side_Strap_L",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 138,
+      "n_wedges": 0,
+      "n_polys": 242,
+      "n_tris": 484
+    },
+    {
+      "prefix": "p010",
+      "name": "Belly_Buckles",
+      "bone": "Spine_Lower",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Lower"
+      ],
+      "crease_ink": true,
+      "n_cells": 203,
+      "n_wedges": 0,
+      "n_polys": 284,
+      "n_tris": 568
+    },
+    {
+      "prefix": "p011",
+      "name": "Shoulder_Strap_R",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Spine_Lower",
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 478,
+      "n_wedges": 0,
+      "n_polys": 754,
+      "n_tris": 1508
+    },
+    {
+      "prefix": "p012",
+      "name": "Shoulder_Strap_L",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Spine_Lower",
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 478,
+      "n_wedges": 0,
+      "n_polys": 754,
+      "n_tris": 1508
+    },
+    {
+      "prefix": "p013",
+      "name": "Backpack",
+      "bone": "Spine_Upper",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper"
+      ],
+      "crease_ink": true,
+      "n_cells": 15582,
+      "n_wedges": 142,
+      "n_polys": 5644,
+      "n_tris": 11268
+    },
+    {
+      "prefix": "p014",
+      "name": "Arm_Sleeve_R",
+      "bone": "UpperArm_R",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper",
+        "UpperArm_R",
+        "Forearm_R",
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 8718,
+      "n_wedges": 0,
+      "n_polys": 3624,
+      "n_tris": 7248
+    },
+    {
+      "prefix": "p015",
+      "name": "Shoulder_Patch_R",
+      "bone": "UpperArm_R",
+      "loc": [
+        -0.076,
+        0.0,
+        -0.075
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "UpperArm_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 363,
+      "n_wedges": 0,
+      "n_polys": 374,
+      "n_tris": 748
+    },
+    {
+      "prefix": "p016",
+      "name": "Elbow_Pad_R",
+      "bone": "ElbowPad_R",
+      "loc": [
+        -0.003,
+        0.059000000000000004,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "ElbowPad_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 297,
+      "n_wedges": 12,
+      "n_polys": 306,
+      "n_tris": 604
+    },
+    {
+      "prefix": "p017",
+      "name": "Hand_Glove_R",
+      "bone": "Hand_R",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 501,
+      "n_wedges": 32,
+      "n_polys": 394,
+      "n_tris": 780
+    },
+    {
+      "prefix": "p018",
+      "name": "Hand_Index_R",
+      "bone": "Hand_R",
+      "loc": [
+        -0.005,
+        -0.033,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 32,
+      "n_wedges": 2,
+      "n_polys": 70,
+      "n_tris": 138
+    },
+    {
+      "prefix": "p019",
+      "name": "Hand_Middle_R",
+      "bone": "Hand_R",
+      "loc": [
+        -0.005,
+        -0.011000000000000001,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 36,
+      "n_wedges": 2,
+      "n_polys": 78,
+      "n_tris": 154
+    },
+    {
+      "prefix": "p020",
+      "name": "Hand_Ring_R",
+      "bone": "Hand_R",
+      "loc": [
+        -0.005,
+        0.011000000000000001,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 32,
+      "n_wedges": 2,
+      "n_polys": 70,
+      "n_tris": 138
+    },
+    {
+      "prefix": "p021",
+      "name": "Hand_Pinky_R",
+      "bone": "Hand_R",
+      "loc": [
+        -0.005,
+        0.032,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 24,
+      "n_wedges": 2,
+      "n_polys": 54,
+      "n_tris": 106
+    },
+    {
+      "prefix": "p022",
+      "name": "Hand_Thumb_R",
+      "bone": "Hand_R",
+      "loc": [
+        0.022000000000000002,
+        -0.034,
+        -0.045
+      ],
+      "rot_deg": [
+        -18.0,
+        26.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 24,
+      "n_wedges": 2,
+      "n_polys": 54,
+      "n_tris": 106
+    },
+    {
+      "prefix": "p023",
+      "name": "Leg_Trouser_R",
+      "bone": "Thigh_R",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Thigh_R",
+        "Shin_R",
+        "Boot_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 13896,
+      "n_wedges": 0,
+      "n_polys": 4872,
+      "n_tris": 9744
+    },
+    {
+      "prefix": "p024",
+      "name": "Knee_Pad_R",
+      "bone": "KneePad_R",
+      "loc": [
+        0.0,
+        -0.078,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "KneePad_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 649,
+      "n_wedges": 24,
+      "n_polys": 558,
+      "n_tris": 1100
+    },
+    {
+      "prefix": "p025",
+      "name": "Calf_Pouch_R",
+      "bone": "Shin_R",
+      "loc": [
+        -0.078,
+        0.01,
+        -0.115
+      ],
+      "rot_deg": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Shin_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 396,
+      "n_wedges": 0,
+      "n_polys": 358,
+      "n_tris": 716
+    },
+    {
+      "prefix": "p026",
+      "name": "Boot_R",
+      "bone": "Boot_R",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Boot_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 5495,
+      "n_wedges": 94,
+      "n_polys": 2390,
+      "n_tris": 4758
+    },
+    {
+      "prefix": "p027",
+      "name": "Boot_InstepStrap_R",
+      "bone": "Boot_R",
+      "loc": [
+        0.0,
+        -0.083,
+        -0.11599999999999999
+      ],
+      "rot_deg": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Boot_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 150,
+      "n_wedges": 0,
+      "n_polys": 250,
+      "n_tris": 500
+    },
+    {
+      "prefix": "p028",
+      "name": "Arm_Sleeve_L",
+      "bone": "UpperArm_L",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Spine_Upper",
+        "UpperArm_L",
+        "Forearm_L",
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 8718,
+      "n_wedges": 0,
+      "n_polys": 3624,
+      "n_tris": 7248
+    },
+    {
+      "prefix": "p029",
+      "name": "Shoulder_Patch_L",
+      "bone": "UpperArm_L",
+      "loc": [
+        0.076,
+        0.0,
+        -0.075
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "UpperArm_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 363,
+      "n_wedges": 0,
+      "n_polys": 374,
+      "n_tris": 748
+    },
+    {
+      "prefix": "p030",
+      "name": "Elbow_Pad_L",
+      "bone": "ElbowPad_L",
+      "loc": [
+        0.003,
+        0.059000000000000004,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "ElbowPad_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 297,
+      "n_wedges": 12,
+      "n_polys": 306,
+      "n_tris": 604
+    },
+    {
+      "prefix": "p031",
+      "name": "Hand_Glove_L",
+      "bone": "Hand_L",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 501,
+      "n_wedges": 32,
+      "n_polys": 394,
+      "n_tris": 780
+    },
+    {
+      "prefix": "p032",
+      "name": "Hand_Index_L",
+      "bone": "Hand_L",
+      "loc": [
+        0.005,
+        -0.033,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 32,
+      "n_wedges": 2,
+      "n_polys": 70,
+      "n_tris": 138
+    },
+    {
+      "prefix": "p033",
+      "name": "Hand_Middle_L",
+      "bone": "Hand_L",
+      "loc": [
+        0.005,
+        -0.011000000000000001,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 36,
+      "n_wedges": 2,
+      "n_polys": 78,
+      "n_tris": 154
+    },
+    {
+      "prefix": "p034",
+      "name": "Hand_Ring_L",
+      "bone": "Hand_L",
+      "loc": [
+        0.005,
+        0.011000000000000001,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 32,
+      "n_wedges": 2,
+      "n_polys": 70,
+      "n_tris": 138
+    },
+    {
+      "prefix": "p035",
+      "name": "Hand_Pinky_L",
+      "bone": "Hand_L",
+      "loc": [
+        0.005,
+        0.032,
+        -0.07200000000000001
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 24,
+      "n_wedges": 2,
+      "n_polys": 54,
+      "n_tris": 106
+    },
+    {
+      "prefix": "p036",
+      "name": "Hand_Thumb_L",
+      "bone": "Hand_L",
+      "loc": [
+        -0.022000000000000002,
+        -0.034,
+        -0.045
+      ],
+      "rot_deg": [
+        -18.0,
+        -26.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Hand_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 24,
+      "n_wedges": 2,
+      "n_polys": 54,
+      "n_tris": 106
+    },
+    {
+      "prefix": "p037",
+      "name": "Leg_Trouser_L",
+      "bone": "Thigh_L",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Thigh_L",
+        "Shin_L",
+        "Boot_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 13794,
+      "n_wedges": 0,
+      "n_polys": 4840,
+      "n_tris": 9680
+    },
+    {
+      "prefix": "p038",
+      "name": "Knee_Pad_L",
+      "bone": "KneePad_L",
+      "loc": [
+        0.0,
+        -0.078,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "KneePad_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 649,
+      "n_wedges": 24,
+      "n_polys": 558,
+      "n_tris": 1100
+    },
+    {
+      "prefix": "p039",
+      "name": "Calf_Pouch_L",
+      "bone": "Shin_L",
+      "loc": [
+        0.078,
+        0.01,
+        -0.115
+      ],
+      "rot_deg": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Shin_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 396,
+      "n_wedges": 0,
+      "n_polys": 358,
+      "n_tris": 716
+    },
+    {
+      "prefix": "p040",
+      "name": "Boot_L",
+      "bone": "Boot_L",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Boot_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 5495,
+      "n_wedges": 94,
+      "n_polys": 2390,
+      "n_tris": 4758
+    },
+    {
+      "prefix": "p041",
+      "name": "Boot_InstepStrap_L",
+      "bone": "Boot_L",
+      "loc": [
+        0.0,
+        -0.083,
+        -0.11599999999999999
+      ],
+      "rot_deg": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Boot_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 150,
+      "n_wedges": 0,
+      "n_polys": 250,
+      "n_tris": 500
+    },
+    {
+      "prefix": "p042",
+      "name": "Belt_Main",
+      "bone": "Pelvis",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 1477,
+      "n_wedges": 0,
+      "n_polys": 1728,
+      "n_tris": 3456
+    },
+    {
+      "prefix": "p043",
+      "name": "Pouch_Front_R",
+      "bone": "Pelvis",
+      "loc": [
+        -0.13,
+        -0.115,
+        0.16
+      ],
+      "rot_deg": [
+        3.0,
+        0.0,
+        -10.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 384,
+      "n_wedges": 20,
+      "n_polys": 332,
+      "n_tris": 660
+    },
+    {
+      "prefix": "p044",
+      "name": "Pouch_Front_L",
+      "bone": "Pelvis",
+      "loc": [
+        0.128,
+        -0.115,
+        0.155
+      ],
+      "rot_deg": [
+        3.0,
+        0.0,
+        10.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 478,
+      "n_wedges": 22,
+      "n_polys": 388,
+      "n_tris": 772
+    },
+    {
+      "prefix": "p045",
+      "name": "Pouch_Side_R",
+      "bone": "Pelvis",
+      "loc": [
+        -0.17500000000000002,
+        -0.01,
+        0.16
+      ],
+      "rot_deg": [
+        2.0,
+        0.0,
+        -86.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 488,
+      "n_wedges": 20,
+      "n_polys": 418,
+      "n_tris": 832
+    },
+    {
+      "prefix": "p046",
+      "name": "Pouch_Side_L",
+      "bone": "Pelvis",
+      "loc": [
+        0.17500000000000002,
+        -0.01,
+        0.16
+      ],
+      "rot_deg": [
+        2.0,
+        0.0,
+        86.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 488,
+      "n_wedges": 20,
+      "n_polys": 418,
+      "n_tris": 832
+    },
+    {
+      "prefix": "p047",
+      "name": "Canister_Hip_L",
+      "bone": "Pelvis",
+      "loc": [
+        0.18,
+        -0.005,
+        0.08
+      ],
+      "rot_deg": [
+        0.0,
+        -5.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 209,
+      "n_wedges": 32,
+      "n_polys": 190,
+      "n_tris": 372
+    },
+    {
+      "prefix": "p048",
+      "name": "Pouch_Rear_Center",
+      "bone": "Pelvis",
+      "loc": [
+        0.0,
+        0.122,
+        0.16
+      ],
+      "rot_deg": [
+        -2.0,
+        0.0,
+        180.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 1296,
+      "n_wedges": 22,
+      "n_polys": 834,
+      "n_tris": 1664
+    },
+    {
+      "prefix": "p049",
+      "name": "Canister_Rear_L",
+      "bone": "Pelvis",
+      "loc": [
+        0.128,
+        0.12,
+        0.145
+      ],
+      "rot_deg": [
+        -2.0,
+        0.0,
+        -8.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 498,
+      "n_wedges": 0,
+      "n_polys": 434,
+      "n_tris": 868
+    },
+    {
+      "prefix": "p050",
+      "name": "Pouch_Rear_R",
+      "bone": "Pelvis",
+      "loc": [
+        -0.125,
+        0.12,
+        0.15
+      ],
+      "rot_deg": [
+        -2.0,
+        0.0,
+        188.0
+      ],
+      "weight_bones": [
+        "Pelvis"
+      ],
+      "crease_ink": true,
+      "n_cells": 396,
+      "n_wedges": 24,
+      "n_polys": 346,
+      "n_tris": 688
+    },
+    {
+      "prefix": "p051",
+      "name": "Harness_VStrap_R",
+      "bone": "Pelvis",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Thigh_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 249,
+      "n_wedges": 0,
+      "n_polys": 346,
+      "n_tris": 692
+    },
+    {
+      "prefix": "p052",
+      "name": "Harness_VStrap_L",
+      "bone": "Pelvis",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Pelvis",
+        "Thigh_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 249,
+      "n_wedges": 0,
+      "n_polys": 346,
+      "n_tris": 692
+    },
+    {
+      "prefix": "p053",
+      "name": "Holster_R",
+      "bone": "Thigh_R",
+      "loc": [
+        -0.096,
+        0.008,
+        -0.115
+      ],
+      "rot_deg": [
+        3.0,
+        -3.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Thigh_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 833,
+      "n_wedges": 8,
+      "n_polys": 675,
+      "n_tris": 1349
+    },
+    {
+      "prefix": "p054",
+      "name": "FlareTool_R",
+      "bone": "Thigh_R",
+      "loc": [
+        -0.06,
+        -0.085,
+        -0.08199999999999999
+      ],
+      "rot_deg": [
+        0.0,
+        8.0,
+        -8.0
+      ],
+      "weight_bones": [
+        "Thigh_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 191,
+      "n_wedges": 36,
+      "n_polys": 248,
+      "n_tris": 490
+    },
+    {
+      "prefix": "p055",
+      "name": "RearTool_R",
+      "bone": "Thigh_R",
+      "loc": [
+        -0.048,
+        0.08800000000000001,
+        -0.085
+      ],
+      "rot_deg": [
+        0.0,
+        -8.0,
+        0.0
+      ],
+      "weight_bones": [
+        "Thigh_R"
+      ],
+      "crease_ink": true,
+      "n_cells": 173,
+      "n_wedges": 0,
+      "n_polys": 268,
+      "n_tris": 536
+    },
+    {
+      "prefix": "p056",
+      "name": "ToolPouch_Front_L",
+      "bone": "Thigh_L",
+      "loc": [
+        0.095,
+        -0.04,
+        -0.125
+      ],
+      "rot_deg": [
+        0.0,
+        6.0,
+        18.0
+      ],
+      "weight_bones": [
+        "Thigh_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 667,
+      "n_wedges": 0,
+      "n_polys": 560,
+      "n_tris": 1120
+    },
+    {
+      "prefix": "p057",
+      "name": "ToolPouch_Rear_L",
+      "bone": "Thigh_L",
+      "loc": [
+        0.092,
+        0.038,
+        -0.11
+      ],
+      "rot_deg": [
+        0.0,
+        5.0,
+        -16.0
+      ],
+      "weight_bones": [
+        "Thigh_L"
+      ],
+      "crease_ink": true,
+      "n_cells": 660,
+      "n_wedges": 0,
+      "n_polys": 526,
+      "n_tris": 1052
+    }
+  ],
+  "palette": {
+    "1": {
+      "name": "white_bright",
+      "rgb": [
+        250,
+        245,
+        235
+      ],
+      "metallic": 0.04,
+      "roughness": 0.38,
+      "emission": 0.0,
+      "coat": 0.08,
+      "seam_group": 1
+    },
+    "2": {
+      "name": "white_hi",
+      "rgb": [
+        238,
+        232,
+        218
+      ],
+      "metallic": 0.04,
+      "roughness": 0.42,
+      "emission": 0.0,
+      "coat": 0.06,
+      "seam_group": 1
+    },
+    "3": {
+      "name": "white_mid",
+      "rgb": [
+        216,
+        208,
+        192
+      ],
+      "metallic": 0.04,
+      "roughness": 0.46,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 1
+    },
+    "4": {
+      "name": "white_shd",
+      "rgb": [
+        184,
+        175,
+        158
+      ],
+      "metallic": 0.04,
+      "roughness": 0.52,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 1
+    },
+    "5": {
+      "name": "white_seam",
+      "rgb": [
+        142,
+        134,
+        120
+      ],
+      "metallic": 0.04,
+      "roughness": 0.62,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 101
+    },
+    "6": {
+      "name": "band_white_hi",
+      "rgb": [
+        236,
+        233,
+        224
+      ],
+      "metallic": 0.06,
+      "roughness": 0.55,
+      "emission": 0.0,
+      "coat": 0.02,
+      "seam_group": 2
+    },
+    "7": {
+      "name": "band_white_mid",
+      "rgb": [
+        204,
+        200,
+        190
+      ],
+      "metallic": 0.06,
+      "roughness": 0.6,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 2
+    },
+    "8": {
+      "name": "band_white_shd",
+      "rgb": [
+        168,
+        164,
+        154
+      ],
+      "metallic": 0.06,
+      "roughness": 0.66,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 2
+    },
+    "9": {
+      "name": "yellow_bright",
+      "rgb": [
+        254,
+        206,
+        62
+      ],
+      "metallic": 0.04,
+      "roughness": 0.4,
+      "emission": 0.0,
+      "coat": 0.06,
+      "seam_group": 3
+    },
+    "10": {
+      "name": "yellow_hi",
+      "rgb": [
+        244,
+        184,
+        38
+      ],
+      "metallic": 0.04,
+      "roughness": 0.44,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 3
+    },
+    "11": {
+      "name": "yellow_mid",
+      "rgb": [
+        216,
+        150,
+        22
+      ],
+      "metallic": 0.04,
+      "roughness": 0.5,
+      "emission": 0.0,
+      "coat": 0.02,
+      "seam_group": 3
+    },
+    "12": {
+      "name": "yellow_shd",
+      "rgb": [
+        174,
+        114,
+        18
+      ],
+      "metallic": 0.04,
+      "roughness": 0.58,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 3
+    },
+    "13": {
+      "name": "yellow_deep",
+      "rgb": [
+        126,
+        78,
+        14
+      ],
+      "metallic": 0.04,
+      "roughness": 0.66,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 3
+    },
+    "14": {
+      "name": "yellow_seam",
+      "rgb": [
+        96,
+        58,
+        10
+      ],
+      "metallic": 0.04,
+      "roughness": 0.72,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 103
+    },
+    "15": {
+      "name": "suit_hi",
+      "rgb": [
+        122,
+        116,
+        106
+      ],
+      "metallic": 0.02,
+      "roughness": 0.78,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 4
+    },
+    "16": {
+      "name": "suit_mid",
+      "rgb": [
+        94,
+        89,
+        80
+      ],
+      "metallic": 0.02,
+      "roughness": 0.82,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 4
+    },
+    "17": {
+      "name": "suit_dark",
+      "rgb": [
+        70,
+        66,
+        60
+      ],
+      "metallic": 0.02,
+      "roughness": 0.86,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 4
+    },
+    "18": {
+      "name": "suit_deep",
+      "rgb": [
+        48,
+        45,
+        41
+      ],
+      "metallic": 0.02,
+      "roughness": 0.88,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 4
+    },
+    "19": {
+      "name": "suit_seam",
+      "rgb": [
+        32,
+        30,
+        27
+      ],
+      "metallic": 0.04,
+      "roughness": 0.82,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 104
+    },
+    "20": {
+      "name": "suit_black",
+      "rgb": [
+        26,
+        24,
+        22
+      ],
+      "metallic": 0.05,
+      "roughness": 0.74,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 5
+    },
+    "21": {
+      "name": "metal_bright",
+      "rgb": [
+        212,
+        214,
+        214
+      ],
+      "metallic": 0.68,
+      "roughness": 0.26,
+      "emission": 0.0,
+      "coat": 0.14,
+      "seam_group": 6
+    },
+    "22": {
+      "name": "metal_hi",
+      "rgb": [
+        178,
+        182,
+        184
+      ],
+      "metallic": 0.62,
+      "roughness": 0.32,
+      "emission": 0.0,
+      "coat": 0.1,
+      "seam_group": 6
+    },
+    "23": {
+      "name": "metal_mid",
+      "rgb": [
+        132,
+        136,
+        140
+      ],
+      "metallic": 0.5,
+      "roughness": 0.38,
+      "emission": 0.0,
+      "coat": 0.05,
+      "seam_group": 6
+    },
+    "24": {
+      "name": "metal_dark",
+      "rgb": [
+        88,
+        92,
+        96
+      ],
+      "metallic": 0.42,
+      "roughness": 0.44,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 6
+    },
+    "25": {
+      "name": "metal_deep",
+      "rgb": [
+        52,
+        55,
+        58
+      ],
+      "metallic": 0.36,
+      "roughness": 0.5,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 7
+    },
+    "26": {
+      "name": "resp_hi",
+      "rgb": [
+        98,
+        98,
+        96
+      ],
+      "metallic": 0.25,
+      "roughness": 0.48,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 8
+    },
+    "27": {
+      "name": "resp_mid",
+      "rgb": [
+        72,
+        72,
+        70
+      ],
+      "metallic": 0.25,
+      "roughness": 0.52,
+      "emission": 0.0,
+      "coat": 0.02,
+      "seam_group": 8
+    },
+    "28": {
+      "name": "resp_dark",
+      "rgb": [
+        46,
+        46,
+        45
+      ],
+      "metallic": 0.22,
+      "roughness": 0.58,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 8
+    },
+    "29": {
+      "name": "brown_hi",
+      "rgb": [
+        164,
+        124,
+        84
+      ],
+      "metallic": 0.02,
+      "roughness": 0.64,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 9
+    },
+    "30": {
+      "name": "brown_mid",
+      "rgb": [
+        128,
+        92,
+        58
+      ],
+      "metallic": 0.02,
+      "roughness": 0.68,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 9
+    },
+    "31": {
+      "name": "brown_dark",
+      "rgb": [
+        90,
+        63,
+        39
+      ],
+      "metallic": 0.02,
+      "roughness": 0.74,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 9
+    },
+    "32": {
+      "name": "brown_deep",
+      "rgb": [
+        58,
+        40,
+        25
+      ],
+      "metallic": 0.02,
+      "roughness": 0.82,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 109
+    },
+    "33": {
+      "name": "tan_hi",
+      "rgb": [
+        214,
+        196,
+        162
+      ],
+      "metallic": 0.02,
+      "roughness": 0.6,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 10
+    },
+    "34": {
+      "name": "tan_mid",
+      "rgb": [
+        174,
+        152,
+        118
+      ],
+      "metallic": 0.02,
+      "roughness": 0.66,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 10
+    },
+    "35": {
+      "name": "tan_dark",
+      "rgb": [
+        128,
+        108,
+        80
+      ],
+      "metallic": 0.02,
+      "roughness": 0.72,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 10
+    },
+    "36": {
+      "name": "tan_seam",
+      "rgb": [
+        92,
+        76,
+        54
+      ],
+      "metallic": 0.02,
+      "roughness": 0.78,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 110
+    },
+    "37": {
+      "name": "orange_hi",
+      "rgb": [
+        228,
+        86,
+        38
+      ],
+      "metallic": 0.04,
+      "roughness": 0.42,
+      "emission": 0.0,
+      "coat": 0.08,
+      "seam_group": 11
+    },
+    "38": {
+      "name": "orange_mid",
+      "rgb": [
+        194,
+        66,
+        26
+      ],
+      "metallic": 0.04,
+      "roughness": 0.48,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 11
+    },
+    "39": {
+      "name": "orange_dark",
+      "rgb": [
+        142,
+        46,
+        18
+      ],
+      "metallic": 0.04,
+      "roughness": 0.56,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 11
+    },
+    "40": {
+      "name": "red_led",
+      "rgb": [
+        228,
+        40,
+        20
+      ],
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "emission": 0.7,
+      "coat": 0.4,
+      "seam_group": 12
+    },
+    "41": {
+      "name": "cheek_mid",
+      "rgb": [
+        146,
+        92,
+        72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.7,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 13
+    },
+    "42": {
+      "name": "cheek_dark",
+      "rgb": [
+        106,
+        64,
+        50
+      ],
+      "metallic": 0.0,
+      "roughness": 0.76,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 13
+    },
+    "43": {
+      "name": "visor_spec",
+      "rgb": [
+        254,
+        224,
+        128
+      ],
+      "metallic": 0.22,
+      "roughness": 0.06,
+      "emission": 0.16,
+      "coat": 0.95,
+      "seam_group": 14
+    },
+    "44": {
+      "name": "visor_hi",
+      "rgb": [
+        246,
+        198,
+        72
+      ],
+      "metallic": 0.28,
+      "roughness": 0.08,
+      "emission": 0.1,
+      "coat": 0.92,
+      "seam_group": 14
+    },
+    "45": {
+      "name": "visor_mid",
+      "rgb": [
+        214,
+        152,
+        28
+      ],
+      "metallic": 0.34,
+      "roughness": 0.1,
+      "emission": 0.06,
+      "coat": 0.92,
+      "seam_group": 14
+    },
+    "46": {
+      "name": "visor_dark",
+      "rgb": [
+        156,
+        98,
+        16
+      ],
+      "metallic": 0.34,
+      "roughness": 0.12,
+      "emission": 0.0,
+      "coat": 0.88,
+      "seam_group": 14
+    },
+    "47": {
+      "name": "emit_white",
+      "rgb": [
+        255,
+        250,
+        224
+      ],
+      "metallic": 0.0,
+      "roughness": 0.12,
+      "emission": 3.8,
+      "coat": 0.2,
+      "seam_group": 15
+    },
+    "48": {
+      "name": "emit_yellow",
+      "rgb": [
+        255,
+        204,
+        52
+      ],
+      "metallic": 0.0,
+      "roughness": 0.14,
+      "emission": 3.0,
+      "coat": 0.2,
+      "seam_group": 15
+    },
+    "49": {
+      "name": "emit_amber",
+      "rgb": [
+        246,
+        174,
+        14
+      ],
+      "metallic": 0.0,
+      "roughness": 0.2,
+      "emission": 0.65,
+      "coat": 0.15,
+      "seam_group": 15
+    },
+    "50": {
+      "name": "sole_hi",
+      "rgb": [
+        108,
+        88,
+        66
+      ],
+      "metallic": 0.02,
+      "roughness": 0.84,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 16
+    },
+    "51": {
+      "name": "sole_mid",
+      "rgb": [
+        80,
+        64,
+        46
+      ],
+      "metallic": 0.02,
+      "roughness": 0.88,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 16
+    },
+    "52": {
+      "name": "sole_dark",
+      "rgb": [
+        48,
+        38,
+        28
+      ],
+      "metallic": 0.02,
+      "roughness": 0.92,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 16
+    },
+    "53": {
+      "name": "glove_hi",
+      "rgb": [
+        78,
+        77,
+        74
+      ],
+      "metallic": 0.04,
+      "roughness": 0.64,
+      "emission": 0.0,
+      "coat": 0.05,
+      "seam_group": 17
+    },
+    "54": {
+      "name": "glove_mid",
+      "rgb": [
+        54,
+        53,
+        50
+      ],
+      "metallic": 0.04,
+      "roughness": 0.68,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 17
+    },
+    "55": {
+      "name": "glove_dark",
+      "rgb": [
+        34,
+        33,
+        31
+      ],
+      "metallic": 0.04,
+      "roughness": 0.74,
+      "emission": 0.0,
+      "coat": 0.04,
+      "seam_group": 17
+    },
+    "56": {
+      "name": "pouch_olive",
+      "rgb": [
+        112,
+        104,
+        92
+      ],
+      "metallic": 0.02,
+      "roughness": 0.74,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 18
+    },
+    "57": {
+      "name": "pouch_ol_dark",
+      "rgb": [
+        78,
+        72,
+        64
+      ],
+      "metallic": 0.02,
+      "roughness": 0.78,
+      "emission": 0.0,
+      "coat": 0.0,
+      "seam_group": 18
+    }
+  }
+}
